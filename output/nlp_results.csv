@@ -1,0 +1,11 @@
+review,entities,sentiment_score,sentiment_label
+I absolutely love the new Apple iPhone 15! The camera quality is amazing.,"Apple, iPhone 15",0.423,Positive
+The Samsung Galaxy Watch battery life is disappointing.,None,-0.6,Negative
+Sony headphones are super comfortable and sound fantastic.,Sony,0.383,Positive
+The Lenovo laptop overheats quickly. Not recommended.,Lenovo,-0.167,Negative
+Amazon Echo has great sound but sometimes doesn’t respond to voice commands.,Amazon Echo,0.6,Positive
+I hate how slow this Dell Inspiron laptop is.,Dell Inspiron,-0.55,Negative
+The Bose speakers provide crystal clear audio quality.,None,0.1,Neutral
+Google Pixel 8 is the best Android phone I've ever used.,Android,1.0,Positive
+The HP printer stopped working after a week.,HP,0.0,Neutral
+Fitbit tracker helps me stay active every day!,None,-0.167,Negative
